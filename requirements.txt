@@ -1,0 +1,7 @@
+requests
+pandas
+matplotlib
+openpyxl
+scikit-learn
+python-telegram-bot
+tk
